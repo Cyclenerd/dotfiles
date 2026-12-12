@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "solidcraft": {
+      "command": "solidcraft-cli",
+      "args": [
+        "mcp",
+        "--compact",
+        "--allow-any-path"
+      ]
+    }
+  }
+}

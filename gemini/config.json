@@ -1,0 +1,31 @@
+{
+  "plugins": {
+    "swarm": {
+      "enabled": true
+    }
+  },
+  "userSettings": {
+    "browserJsExecutionPolicy": "BROWSER_JS_EXECUTION_POLICY_DISABLED",
+    "customThemeSeedsDark": {
+      "background": "#282A36",
+      "foregroundOverride": "#F8F8F2",
+      "preset": "Dracula",
+      "primary": "#BD93F9"
+    },
+    "globalPermissionGrants": {
+      "allow": [
+        "execute_url(localhost)",
+        "read_file(/Users/nils/.gemini/config/mcp_config.json)",
+        "read_file(/Users/nils/.gemini/antigravity/mcp_config.json)",
+        "mcp(solidcraft/skill_reference)",
+        "mcp(solidcraft/inspect_design)",
+        "mcp(solidcraft/find_commands)",
+        "mcp(solidcraft/batch)",
+        "mcp(solidcraft/measure)",
+        "mcp(solidcraft/body_topology)",
+        "mcp(solidcraft/call_command)",
+        "mcp(solidcraft/screenshot)"
+      ]
+    }
+  }
+}
